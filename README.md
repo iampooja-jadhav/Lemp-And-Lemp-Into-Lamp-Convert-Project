@@ -1,4 +1,4 @@
-# Lemp-And-Lemp-Into-Lamp-Convert-Project
+# LEMP-And-LEMP-Into-LAMP-Conversion-Project
 
 ## LEMP Stack Deployment With Variable using Ansible
 ### Project Overview
